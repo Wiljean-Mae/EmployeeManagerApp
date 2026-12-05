@@ -17,8 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\EmployeeManagerApp\EmployeeManagerApp.csproj" />
-  </ItemGroup>
+	  <ProjectReference Include="..\EmployeeManagerApp.csproj" />  </ItemGroup>
 
   <ItemGroup>
     <Using Include="NUnit.Framework" />

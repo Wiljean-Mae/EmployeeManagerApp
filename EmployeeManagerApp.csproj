@@ -16,7 +16,13 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="System.Diagnostics.Tools" Version="4.3.0" />
   </ItemGroup>
 
+	<ItemGroup>
+		<Compile Remove="EmployeeManagerApp.Tests\**" />
+		<Content Remove="EmployeeManagerApp.Tests\**" />
+		<EmbeddedResource Remove="EmployeeManagerApp.Tests\**" />
+		<None Remove="EmployeeManagerApp.Tests\**" />
+	</ItemGroup>
+	
 </Project>
